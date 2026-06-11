@@ -1,0 +1,417 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
+<!-- saved from url=(0063)https://web1.eng.famu.fsu.edu/~dommelen/quantum/style_a/kg.html -->
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<title>A.14 The Klein-Gordon equation</title>
+<meta name="description" content="A.14 The Klein-Gordon equation">
+<meta name="resource-type" content="document">
+<meta name="distribution" content="global">
+
+
+<meta name="Generator" content="LaTeX2HTML v2002-2-1">
+<meta http-equiv="Content-Style-Type" content="text/css">
+
+<link rel="STYLESHEET" href="./A.14 The Klein-Gordon equation_files/index.css">
+
+<link rel="next" href="https://web1.eng.famu.fsu.edu/~dommelen/quantum/style_a/qft.html">
+<link rel="previous" href="https://web1.eng.famu.fsu.edu/~dommelen/quantum/style_a/nt_ise.html">
+<link rel="up" href="https://web1.eng.famu.fsu.edu/~dommelen/quantum/style_a/addtop.html">
+<link rel="next" href="https://web1.eng.famu.fsu.edu/~dommelen/quantum/style_a/qft.html">
+</head>
+
+<body>
+
+<div class="navigation">
+<table width="100%" border="2" cellpadding="0" cellspacing="0"><tbody><tr>
+<td><table width="100%" border="0" cellpadding="2" cellspacing="0"><tbody><tr>
+<td class="runner">&nbsp;Quan­tum Me­chan­ics for En­gi­neers</td>
+<td class="runner" align="CENTER">&nbsp;</td>
+<td class="runner" align="RIGHT">© Leon van Dom­me­len&nbsp;</td>
+</tr></tbody></table></td>
+</tr></tbody></table>
+
+<br class="small">
+
+<table width="100%" border="0" cellpadding="0" cellspacing="0"><tbody><tr>
+<td><table border="1" cellpadding="0" cellspacing="0">
+<tbody><tr><td>
+<a name="tex2html5786" href="https://web1.eng.famu.fsu.edu/~dommelen/quantum/style_a/nt_ise.html">
+<img width="52" height="24" align="TOP" border="0" alt="previous" src="./A.14 The Klein-Gordon equation_files/prev.gif"></a></td></tr></tbody></table></td>
+<td><table border="1" cellpadding="0" cellspacing="0">
+<tbody><tr><td>
+<a name="tex2html5792" href="https://web1.eng.famu.fsu.edu/~dommelen/quantum/style_a/addtop.html">
+<img width="35" height="24" align="TOP" border="0" alt="up" src="./A.14 The Klein-Gordon equation_files/up.gif"></a></td></tr></tbody></table></td>
+<td><table border="1" cellpadding="0" cellspacing="0">
+<tbody><tr><td>
+<a name="tex2html5794" href="https://web1.eng.famu.fsu.edu/~dommelen/quantum/style_a/contents.html">
+<img width="86" height="24" align="TOP" border="0" alt="contents" src="./A.14 The Klein-Gordon equation_files/contents.gif"></a></td></tr></tbody></table></td>
+<td><table border="1" cellpadding="0" cellspacing="0">
+<tbody><tr><td>
+<a name="tex2html5796" href="https://web1.eng.famu.fsu.edu/~dommelen/quantum/style_a/indexpage.html">
+<img width="56" height="24" align="TOP" border="0" alt="index" src="./A.14 The Klein-Gordon equation_files/index.gif"></a></td></tr></tbody></table></td>
+<td width="100%" align="RIGHT">
+Next: <a name="tex2html5799" href="https://web1.eng.famu.fsu.edu/~dommelen/quantum/style_a/qft.html">A.15 Quan­tum Field The­ory in a Nanoshell</a>
+&nbsp;</td><td><table border="1" cellpadding="0" cellspacing="0">
+<tbody><tr><td>
+<a name="tex2html5798" href="https://web1.eng.famu.fsu.edu/~dommelen/quantum/style_a/qft.html">
+<img width="52" height="24" align="TOP" border="0" alt="next" src="./A.14 The Klein-Gordon equation_files/next.gif"></a></td></tr></tbody></table></td>
+</tr></tbody></table>
+
+<hr>
+
+</div>
+<!--End of Navigation Panel-->
+
+<h3><a name="SECTION091140000000000000000"></a><a name="sec:kg"></a>
+<br>
+A.<span class="arabic">14</span> The Klein-Gor­don equa­tion
+</h3>
+
+<p class="par">
+The Schrö­din­ger equa­tion for the quan­tum wave func­tion is based on
+the non­rel­a­tivis­tic ex­pres­sion for the en­ergy of a par­ti­cle.  This
+ad­den­dum looks at the sim­plest rel­a­tivis­tic equa­tion for wave
+func­tions, called the Klein-Gor­don equa­tion.  The dis­cus­sion will
+largely be re­stricted to a spin­less par­ti­cle in empty space, where
+there is no po­ten­tial en­ergy.  How­ever, the Klein-Gor­don equa­tion is
+the first step to more com­plex rel­a­tivis­tic equa­tions.
+
+</p><p class="par">
+Re­call first how the Schrö­din­ger equa­tion arose.  If there is no po­ten­tial
+en­ergy, clas­si­cal physics says that the en­ergy <nobr><span class="MATH"><img width="18" height="16" align="BOTTOM" class="BOT" border="0" src="./A.14 The Klein-Gordon equation_files/img19.gif" alt="$E$"></span></nobr> is just the ki­netic
+en­ergy <nobr><span class="MATH"><img width="21" height="24" align="MIDDLE" class="MID" border="0" src="./A.14 The Klein-Gordon equation_files/img1348.gif" alt="$p^2$"></span><span class="MATH"><img width="11" height="24" align="MIDDLE" class="MID" border="0" src="./A.14 The Klein-Gordon equation_files/img120.gif" alt="$\raisebox{.5pt}{$/$}$"></span></nobr>​<nobr><span class="MATH"><img width="31" height="15" align="BOTTOM" class="BOT" border="0" src="./A.14 The Klein-Gordon equation_files/img1278.gif" alt="$2m$"></span></nobr> of the par­ti­cle.  Here <nobr><span class="MATH"><img width="14" height="18" align="MIDDLE" class="MID" border="0" src="./A.14 The Klein-Gordon equation_files/img29.gif" alt="$p$"></span></nobr> is the lin­ear mo­men­tum of
+the par­ti­cle and <nobr><span class="MATH"><img width="21" height="10" align="BOTTOM" class="BOT" border="0" src="./A.14 The Klein-Gordon equation_files/img21.gif" alt="$m$"></span></nobr> its mass.  Quan­tum me­chan­ics re­places the en­ergy
+<nobr><span class="MATH"><img width="18" height="16" align="BOTTOM" class="BOT" border="0" src="./A.14 The Klein-Gordon equation_files/img19.gif" alt="$E$"></span></nobr> by the op­er­a­tor <nobr><span class="MATH"><img width="33" height="16" align="BOTTOM" class="BOT" border="0" src="./A.14 The Klein-Gordon equation_files/img3884.gif" alt="${\rm i}\hbar\partial$"></span><span class="MATH"><img width="11" height="24" align="MIDDLE" class="MID" border="0" src="./A.14 The Klein-Gordon equation_files/img120.gif" alt="$\raisebox{.5pt}{$/$}$"></span></nobr>​<nobr><span class="MATH"><img width="22" height="16" align="BOTTOM" class="BOT" border="0" src="./A.14 The Klein-Gordon equation_files/img3885.gif" alt="$\partial{t}$"></span></nobr> and the mo­men­tum
+<nobr><span class="MATH"><img width="15" height="20" align="MIDDLE" class="MID" border="0" src="./A.14 The Klein-Gordon equation_files/img220.gif" alt="${\skew0\vec p}$"></span></nobr> by <nobr><span class="MATH"><img width="31" height="16" align="BOTTOM" class="BOT" border="0" src="./A.14 The Klein-Gordon equation_files/img590.gif" alt="$\hbar\nabla$"></span><span class="MATH"><img width="11" height="24" align="MIDDLE" class="MID" border="0" src="./A.14 The Klein-Gordon equation_files/img120.gif" alt="$\raisebox{.5pt}{$/$}$"></span></nobr>​<nobr><span class="MATH"><img width="8" height="15" align="BOTTOM" class="BOT" border="0" src="./A.14 The Klein-Gordon equation_files/img181.gif" alt="${\rm i}$"></span>,</nobr> where
+<br></p><p class="dedb"></p>
+<div align="CENTER" class="mathdisplay">
+
+<img width="217" height="51" border="0" src="./A.14 The Klein-Gordon equation_files/img3886.gif" alt="\begin{displaymath}
+\nabla = {\hat\imath}\frac{\partial }{\partial x} +
+{\hat\...
+...{\partial }{\partial y} + {\hat k}\frac{\partial }{\partial z}
+\end{displaymath}">
+</div>
+<br class="dedb" clear="ALL">
+<p class="dedb"></p>
+Then it ap­plies the re­sult­ing op­er­a­tors on the wave func­tion
+<nobr><span class="MATH"><img width="17" height="15" align="BOTTOM" class="BOT" border="0" src="./A.14 The Klein-Gordon equation_files/img377.gif" alt="$\Psi$"></span>.</nobr>  That then pro­duces the Schrö­din­ger equa­tion
+<br><p class="dedb"></p>
+<div align="CENTER" class="mathdisplay">
+
+<img width="179" height="49" border="0" src="./A.14 The Klein-Gordon equation_files/img3887.gif" alt="\begin{displaymath}
+{\rm i}\hbar \frac{\partial\Psi}{\partial t} = -\frac{\hbar^2}{2m} \nabla^2 \Psi
+\end{displaymath}">
+</div>
+<br class="dedb" clear="ALL">
+<p class="dedb"></p>
+So­lu­tions with a def­i­nite value <nobr><span class="MATH"><img width="18" height="16" align="BOTTOM" class="BOT" border="0" src="./A.14 The Klein-Gordon equation_files/img19.gif" alt="$E$"></span></nobr> for the en­ergy take the form
+<nobr><span class="MATH"><img width="17" height="15" align="BOTTOM" class="BOT" border="0" src="./A.14 The Klein-Gordon equation_files/img377.gif" alt="$\Psi$"></span></nobr> <nobr><span class="MATH"><img width="17" height="8" align="BOTTOM" class="BOT" border="0" src="./A.14 The Klein-Gordon equation_files/img18.gif" alt="$\vphantom0\raisebox{1.5pt}{$=$}$"></span></nobr> <nobr><span class="MATH"><img width="87" height="28" align="MIDDLE" class="MID" border="0" src="./A.14 The Klein-Gordon equation_files/img3888.gif" alt="$ce^{-{{\rm i}}Et/\hbar}\psi$"></span>.</nobr>  Sub­sti­tut­ing that into
+the Schrö­din­ger equa­tion and re­ar­rang­ing pro­duces the so-called Hamil­ton­ian
+eigen­value prob­lem
+<br><p class="dedb"></p>
+<div align="CENTER" class="mathdisplay">
+
+<img width="156" height="49" border="0" src="./A.14 The Klein-Gordon equation_files/img3889.gif" alt="\begin{displaymath}
+-\frac{\hbar^2}{2m} \nabla^2 \psi = E \psi
+\end{displaymath}">
+</div>
+<br class="dedb" clear="ALL">
+<p class="dedb"></p>
+Here <nobr><span class="MATH"><img width="16" height="20" align="MIDDLE" class="MID" border="0" src="./A.14 The Klein-Gordon equation_files/img424.gif" alt="$\psi$"></span></nobr> is called the en­ergy eigen­func­tion.
+
+<p class="par">
+Ac­cord­ing to clas­si­cal rel­a­tiv­ity how­ever, the en­ergy <nobr><span class="MATH"><img width="18" height="16" align="BOTTOM" class="BOT" border="0" src="./A.14 The Klein-Gordon equation_files/img19.gif" alt="$E$"></span></nobr> of a
+par­ti­cle in empty space is not just ki­netic en­ergy, but also rest mass
+en­ergy <nobr><span class="MATH"><img width="38" height="18" align="BOTTOM" class="BOT" border="0" src="./A.14 The Klein-Gordon equation_files/img20.gif" alt="$mc^2$"></span>,</nobr> where <nobr><span class="MATH"><img width="11" height="10" align="BOTTOM" class="BOT" border="0" src="./A.14 The Klein-Gordon equation_files/img22.gif" alt="$c$"></span></nobr> is the speed of light.  In par­tic­u­lar,
+chap­ter <a href="https://web1.eng.famu.fsu.edu/~dommelen/quantum/style_a/sprelov.html#sec:sprelove">1.1.2</a> (<a href="https://web1.eng.famu.fsu.edu/~dommelen/quantum/style_a/sprelov.html#eq:relE">1.2</a>),
+<br></p><p class="dedb"></p>
+<div align="CENTER" class="mathdisplay">
+
+<img width="199" height="27" border="0" src="./A.14 The Klein-Gordon equation_files/img3890.gif" alt="\begin{displaymath}
+E = \sqrt{(mc^2)^2 + p^2c^2}
+\end{displaymath}">
+</div>
+<br class="dedb" clear="ALL">
+<p class="dedb"></p>
+The mo­men­tum can be iden­ti­fied with the same op­er­a­tor as be­fore.  But
+square roots of op­er­a­tors are very ugly.  So the smart thing to do is
+to square both sides above.  Mak­ing the same sub­sti­tu­tions as for the
+Schrö­din­ger equa­tion and clean­ing up then gives the “<a name="130208"></a>Klein-Gor­don equa­tion”
+<br>
+<div align="RIGHT" class="mathdisplay">
+
+<a name="eq:kg"></a>
+<table width="100%" align="CENTER">
+<tbody><tr valign="MIDDLE"><td align="CENTER" nowrap=""><a name="eq:kg"></a><img width="305" height="71" border="0" src="./A.14 The Klein-Gordon equation_files/img3891.gif" alt="\begin{displaymath}
+\fbox{$\displaystyle
+- \frac{1}{c^2} \frac{\partial^2\Psi}...
+...\nabla^2 \Psi = \left(\frac{mc^2}{\hbar c}\right)^2 \Psi
+$} %
+\end{displaymath}"></td>
+<td class="eqno" width="10" align="RIGHT">
+(A.<span class="arabic">43</span>)</td></tr>
+</tbody></table>
+<br class="deeb" clear="ALL"></div><p class="deeb"></p>
+
+<p class="par">
+So­lu­tions <nobr><span class="MATH"><img width="87" height="28" align="MIDDLE" class="MID" border="0" src="./A.14 The Klein-Gordon equation_files/img3888.gif" alt="$ce^{-{{\rm i}}Et/\hbar}\psi$"></span></nobr> with def­i­nite en­ergy <nobr><span class="MATH"><img width="18" height="16" align="BOTTOM" class="BOT" border="0" src="./A.14 The Klein-Gordon equation_files/img19.gif" alt="$E$"></span></nobr> sat­isfy
+the <q>time-in­de­pen­dent Klein-Gor­don equa­tion</q>
+or square Hamil­ton­ian eigen­value prob­lem
+<br></p><p class="dedb"></p>
+<div align="CENTER" class="mathdisplay">
+
+<img width="276" height="25" border="0" src="./A.14 The Klein-Gordon equation_files/img3892.gif" alt="\begin{displaymath}
+- \hbar^2c^2 \nabla^2 \psi + (mc^2)^2 \psi = E^2 \psi
+\end{displaymath}">
+</div>
+<br class="dedb" clear="ALL">
+<p class="dedb"></p>
+This may be rewrit­ten in a form so that both the Schrö­din­ger equa­tion
+and the Klein-Gor­don equa­tion are cov­ered:
+<br>
+<div align="RIGHT" class="mathdisplay">
+
+<a name="eq:kgti"></a>
+<table width="100%" align="CENTER">
+<tbody><tr valign="MIDDLE"><td align="CENTER" nowrap=""><a name="eq:kgti"></a><img width="709" height="125" border="0" src="./A.14 The Klein-Gordon equation_files/img3893.gif" alt="\begin{displaymath}
+\fbox{$\displaystyle
+\mbox{empty space:}\quad
+- \nabla^2 ...
+...rac{\sqrt{E^2 - (mc^2)^2}}{\hbar c}
+\end{array} \right.
+$} %
+\end{displaymath}"></td>
+<td class="eqno" width="10" align="RIGHT">
+(A.<span class="arabic">44</span>)</td></tr>
+</tbody></table>
+<br class="deeb" clear="ALL"></div><p class="deeb"></p>
+Here the con­stant <nobr><span class="MATH"><img width="12" height="15" align="BOTTOM" class="BOT" border="0" src="./A.14 The Klein-Gordon equation_files/img307.gif" alt="$k$"></span></nobr> is called the <q>wave num­ber.</q>
+Note that the non­rel­a­tivis­tic en­ergy does not in­clude the rest mass
+en­ergy.  When that is taken into ac­count, the Schrö­din­ger ex­pres­sion
+for <nobr><span class="MATH"><img width="12" height="15" align="BOTTOM" class="BOT" border="0" src="./A.14 The Klein-Gordon equation_files/img307.gif" alt="$k$"></span></nobr> above is the non­rel­a­tivis­tic ap­prox­i­ma­tion for the
+Klein-Gor­don <nobr><span class="MATH"><img width="12" height="15" align="BOTTOM" class="BOT" border="0" src="./A.14 The Klein-Gordon equation_files/img307.gif" alt="$k$"></span></nobr> as it should be.
+
+<p class="par">
+Fur­ther note that rel­a­tivis­tic or not, the mag­ni­tude of lin­ear
+mo­men­tum <nobr><span class="MATH"><img width="14" height="18" align="MIDDLE" class="MID" border="0" src="./A.14 The Klein-Gordon equation_files/img29.gif" alt="$p$"></span></nobr> is given by the “<a name="130242"></a>de Broglie re­la­tion” <nobr><span class="MATH"><img width="14" height="18" align="MIDDLE" class="MID" border="0" src="./A.14 The Klein-Gordon equation_files/img29.gif" alt="$p$"></span></nobr> <nobr><span class="MATH"><img width="17" height="8" align="BOTTOM" class="BOT" border="0" src="./A.14 The Klein-Gordon equation_files/img18.gif" alt="$\vphantom0\raisebox{1.5pt}{$=$}$"></span></nobr> <nobr><span class="MATH"><img width="24" height="15" align="BOTTOM" class="BOT" border="0" src="./A.14 The Klein-Gordon equation_files/img1400.gif" alt="${\hbar}k$"></span>.</nobr>  That is
+be­cause rel­a­tivis­tic or not the mo­men­tum op­er­a­tor is
+<nobr><span class="MATH"><img width="31" height="16" align="BOTTOM" class="BOT" border="0" src="./A.14 The Klein-Gordon equation_files/img590.gif" alt="$\hbar\nabla$"></span><span class="MATH"><img width="11" height="24" align="MIDDLE" class="MID" border="0" src="./A.14 The Klein-Gordon equation_files/img120.gif" alt="$\raisebox{.5pt}{$/$}$"></span></nobr>​<nobr><span class="MATH"><img width="8" height="15" align="BOTTOM" class="BOT" border="0" src="./A.14 The Klein-Gordon equation_files/img181.gif" alt="${\rm i}$"></span>,</nobr> so <nobr><span class="MATH"><img width="21" height="24" align="MIDDLE" class="MID" border="0" src="./A.14 The Klein-Gordon equation_files/img1833.gif" alt="${\widehat p}^2$"></span></nobr> <nobr><span class="MATH"><img width="17" height="8" align="BOTTOM" class="BOT" border="0" src="./A.14 The Klein-Gordon equation_files/img18.gif" alt="$\vphantom0\raisebox{1.5pt}{$=$}$"></span></nobr> <nobr><span class="MATH"><img width="16" height="6" align="BOTTOM" class="BOT" border="0" src="./A.14 The Klein-Gordon equation_files/img47.gif" alt="$\vphantom{0}\raisebox{1.5pt}{$-$}$"></span><span class="MATH"><img width="48" height="19" align="BOTTOM" class="BOT" border="0" src="./A.14 The Klein-Gordon equation_files/img3894.gif" alt="$\hbar^2\nabla^2$"></span>.</nobr>
+Sim­i­larly, rel­a­tivis­tic or not, the en­ergy is as­so­ci­ated the op­er­a­tor
+<nobr><span class="MATH"><img width="33" height="16" align="BOTTOM" class="BOT" border="0" src="./A.14 The Klein-Gordon equation_files/img3884.gif" alt="${\rm i}\hbar\partial$"></span><span class="MATH"><img width="11" height="24" align="MIDDLE" class="MID" border="0" src="./A.14 The Klein-Gordon equation_files/img120.gif" alt="$\raisebox{.5pt}{$/$}$"></span></nobr>​<nobr><span class="MATH"><img width="22" height="16" align="BOTTOM" class="BOT" border="0" src="./A.14 The Klein-Gordon equation_files/img3885.gif" alt="$\partial{t}$"></span>.</nobr>  That means that the
+time-de­pen­dent fac­tor in states of def­i­nite en­ergy is
+<nobr><span class="MATH"><img width="63" height="19" align="BOTTOM" class="BOT" border="0" src="./A.14 The Klein-Gordon equation_files/img1829.gif" alt="$e^{-{{\rm i}}Et/\hbar}$"></span>.</nobr>  That al­lows the en­ergy to be as­so­ci­ated
+with an <q>an­gu­lar fre­quency</q> <nobr><span class="MATH"><img width="15" height="10" align="BOTTOM" class="BOT" border="0" src="./A.14 The Klein-Gordon equation_files/img42.gif" alt="$\omega$"></span></nobr> by writ­ing the
+ex­po­nen­tial as <nobr><span class="MATH"><img width="45" height="18" align="BOTTOM" class="BOT" border="0" src="./A.14 The Klein-Gordon equation_files/img3895.gif" alt="$e^{-{\rm i}{\omega}t}$"></span>.</nobr>  The re­la­tion­ship be­tween
+en­ergy and fre­quency is then <nobr><span class="MATH"><img width="18" height="16" align="BOTTOM" class="BOT" border="0" src="./A.14 The Klein-Gordon equation_files/img19.gif" alt="$E$"></span></nobr> <nobr><span class="MATH"><img width="17" height="8" align="BOTTOM" class="BOT" border="0" src="./A.14 The Klein-Gordon equation_files/img18.gif" alt="$\vphantom0\raisebox{1.5pt}{$=$}$"></span></nobr> <nobr><span class="MATH"><img width="26" height="15" align="BOTTOM" class="BOT" border="0" src="./A.14 The Klein-Gordon equation_files/img3896.gif" alt="${\hbar}\omega$"></span>.</nobr>  That is
+known as the “<a name="130255"></a>Planck-Ein­stein re­la­tion” when ap­plied to pho­tons.  In short,
+rel­a­tivis­tic or not,
+<br>
+</p><div align="RIGHT" class="mathdisplay">
+
+<a name="pandE"></a>
+<table width="100%" align="CENTER">
+<tbody><tr valign="MIDDLE"><td align="CENTER" nowrap=""><a name="pandE"></a><img width="198" height="33" border="0" src="./A.14 The Klein-Gordon equation_files/img3897.gif" alt="\begin{displaymath}
+\fbox{$\displaystyle
+p = \hbar k \qquad E = \hbar\omega
+$} %
+\end{displaymath}"></td>
+<td class="eqno" width="10" align="RIGHT">
+(A.<span class="arabic">45</span>)</td></tr>
+</tbody></table>
+<br class="deeb" clear="ALL"></div><p class="deeb"></p>
+The wave num­ber <nobr><span class="MATH"><img width="12" height="15" align="BOTTOM" class="BOT" border="0" src="./A.14 The Klein-Gordon equation_files/img307.gif" alt="$k$"></span></nobr> is the quan­tum num­ber of lin­ear mo­men­tum, and the
+an­gu­lar fre­quency <nobr><span class="MATH"><img width="15" height="10" align="BOTTOM" class="BOT" border="0" src="./A.14 The Klein-Gordon equation_files/img42.gif" alt="$\omega$"></span></nobr> is the one of en­ergy. See ad­den­dum
+{<a href="https://web1.eng.famu.fsu.edu/~dommelen/quantum/style_a/nt_physsym.html#sec:nt_physsym">A.19</a>} for more on how these num­bers arise
+phys­i­cally from sym­me­tries of na­ture.
+
+<p class="par">
+It may be noted that Schrö­din­ger wrote down the Klein-Gor­don
+equa­tion first.  But when he added the Coulomb po­ten­tial, he was not
+able to get the en­ergy lev­els of the hy­dro­gen atom.  To fix that
+prob­lem, he wrote down the sim­pler non­rel­a­tivis­tic equa­tion that bears
+his name.  The prob­lem in the rel­a­tivis­tic case is that af­ter you add
+the Coulomb po­ten­tial to the en­ergy, you can no longer square away the
+square root.  Even­tu­ally, Dirac fig­ured out how to get around that
+prob­lem, chap­ter <a href="https://web1.eng.famu.fsu.edu/~dommelen/quantum/style_a/dirac.html#sec:dirac">12.12</a> and {<a href="https://web1.eng.famu.fsu.edu/~dommelen/quantum/style_a/nt_dfs.html#sec:nt_dfs">D.81</a>}.  In brief,
+he as­sumed that the wave func­tion for the elec­tron is not a scalar,
+but a four-di­men­sion­al vec­tor, (two spin states for the elec­tron, plus
+two spin states for the as­so­ci­ated anti­elec­tron, or positron.) Then he
+as­sumed that the square root takes a sim­ple form for that vec­tor.
+
+</p><p class="par">
+Since this ad­den­dum as­sumes a par­ti­cle in empty space, the prob­lem with
+the Coulomb po­ten­tial does not arise.  But there are other is­sues.
+The good news is that ac­cord­ing to the Klein-Gor­don equa­tion, ef­fects
+do not prop­a­gate at speeds faster than the speed of light.  That is
+known from the the­ory of par­tial dif­fer­en­tial equa­tions.  In clas­si­cal
+physics, ef­fects can­not prop­a­gate faster than the speed of light, so
+it is some­what re­as­sur­ing that the Klein-Gor­don equa­tion re­spects
+that.
+
+</p><p class="par">
+Also, all in­er­tial ob­servers agree about the Klein-Gor­don equa­tion,
+re­gard­less of the mo­tion of the ob­server.  That is be­cause all
+in­er­tial ob­servers agree about the rest mass <nobr><span class="MATH"><img width="21" height="10" align="BOTTOM" class="BOT" border="0" src="./A.14 The Klein-Gordon equation_files/img21.gif" alt="$m$"></span></nobr> of a par­ti­cle and the
+value of the speed of light <nobr><span class="MATH"><img width="11" height="10" align="BOTTOM" class="BOT" border="0" src="./A.14 The Klein-Gordon equation_files/img22.gif" alt="$c$"></span>.</nobr>  So they all agree about the
+right hand side in the Klein-Gor­don equa­tion (<a href="https://web1.eng.famu.fsu.edu/~dommelen/quantum/style_a/kg.html#eq:kg">A.43</a>).  And the
+left hand side in the Klein-Gor­don equa­tion is also the same for all
+in­er­tial ob­servers.  You can crunch that out us­ing the Lorentz
+trans­form as given in chap­ter <a href="https://web1.eng.famu.fsu.edu/~dommelen/quantum/style_a/sprellt.html#sec:sprelltf">1.2.1</a> (<a href="https://web1.eng.famu.fsu.edu/~dommelen/quantum/style_a/sprellt.html#eq:rellor">1.6</a>).
+(Those fa­mil­iar with in­dex no­ta­tion as briefly de­scribed in chap­ter
+<a href="https://web1.eng.famu.fsu.edu/~dommelen/quantum/style_a/sprellt.html#sec:sprellti">1.2.5</a> rec­og­nize the en­tire left hand side as be­ing sim­ply
+<nobr><span class="MATH"><img width="63" height="24" align="MIDDLE" class="MID" border="0" src="./A.14 The Klein-Gordon equation_files/img3898.gif" alt="$\partial^\mu\partial_\mu\Psi$"></span>.</nobr>  That is un­changed go­ing from
+one ob­server to the next, be­cause the up­per in­dex trans­forms un­der the
+Lorentz trans­form and the lower in­dex un­der the in­verse Lorentz
+trans­form.  The op­er­a­tor <nobr><span class="MATH"><img width="46" height="24" align="MIDDLE" class="MID" border="0" src="./A.14 The Klein-Gordon equation_files/img3899.gif" alt="$\partial^\mu\partial_\mu$"></span></nobr> is called the
+“<a name="138629"></a>D’Alem­bert­ian,” much like <nobr><span class="MATH"><img width="28" height="19" align="BOTTOM" class="BOT" border="0" src="./A.14 The Klein-Gordon equation_files/img395.gif" alt="$\nabla^2$"></span></nobr> is called the
+Lapla­cian.)
+
+</p><p class="par">
+But the bad news is that the Klein-Gor­don equa­tion does not
+nec­es­sar­ily pre­serve the in­te­gral of the square mag­ni­tude of the wave
+func­tion.  The Schrö­din­ger equa­tion im­plies that,
+{<a href="https://web1.eng.famu.fsu.edu/~dommelen/quantum/style_a/d_cons.html#sec:d_cons">D.32</a>},
+<br></p><p class="dedb"></p>
+<div align="CENTER" class="mathdisplay">
+
+<img width="432" height="51" border="0" src="./A.14 The Klein-Gordon equation_files/img3900.gif" alt="\begin{displaymath}
+\int_{\rm all} \vert\Psi\vert^2{ \rm d}^3{\skew0\vec r}= \mbox{constant, the same for all time}
+\end{displaymath}">
+</div>
+<br class="dedb" clear="ALL">
+<p class="dedb"></p>
+The wave func­tion is then nor­mal­ized so that the con­stant is 1.
+Ac­cord­ing to the Born sta­tis­ti­cal in­ter­pre­ta­tion, chap­ter
+<a href="https://web1.eng.famu.fsu.edu/~dommelen/quantum/style_a/newphys.html#sec:newphys">3.1</a>, the in­te­gral above rep­re­sents the prob­a­bil­ity of
+find­ing the par­ti­cle if you look at all pos­si­ble po­si­tions.  That must
+be 1 at what­ever time you look; the par­ti­cle must be some­where.
+Be­cause the Schrö­din­ger equa­tion en­sures that the in­te­gral above
+stays 1, it en­sures that the par­ti­cle can­not just dis­ap­pear, and that
+no sec­ond par­ti­cle can show up out of nowhere.
+
+<p class="par">
+But the Klein-Gor­don equa­tion does not pre­serve the in­te­gral above.
+There­fore the num­ber of par­ti­cles is not nec­es­sar­ily pre­served.  That
+is not as bad as it looks, any­way, be­cause in rel­a­tiv­ity the
+mass-en­ergy equiv­a­lence al­lows par­ti­cles to be cre­ated or de­stroyed,
+chap­ter <a href="https://web1.eng.famu.fsu.edu/~dommelen/quantum/style_a/sprelov.html#sec:sprelove">1.1.2</a>.  But cer­tainly, the in­ter­pre­ta­tion of the
+wave func­tion is not a pri­ori ob­vi­ous.  The in­te­gral that the
+Klein-Gor­don equa­tion does pre­serve is, {<a href="https://web1.eng.famu.fsu.edu/~dommelen/quantum/style_a/d_cons.html#sec:d_cons">D.32</a>},
+<br></p><p class="dedb"></p>
+<div align="CENTER" class="mathdisplay">
+
+<img width="452" height="59" border="0" src="./A.14 The Klein-Gordon equation_files/img3901.gif" alt="\begin{displaymath}
+\int_{\rm all}
+\left\vert \frac{1}{c} \frac{\partial\Psi}{...
+...\Psi \right\vert^2
+{ \rm d}^3{\skew0\vec r}= \mbox{constant}
+\end{displaymath}">
+</div>
+<br class="dedb" clear="ALL">
+<p class="dedb"></p>
+It is maybe some­what com­fort­ing that ac­cord­ing to this ex­pres­sion, the
+in­te­gral of <nobr><span class="MATH"><img width="37" height="24" align="MIDDLE" class="MID" border="0" src="./A.14 The Klein-Gordon equation_files/img364.gif" alt="$\vert\Psi\vert^2$"></span></nobr> must at least re­main bounded.  That does as­sume
+that the rest mass <nobr><span class="MATH"><img width="21" height="10" align="BOTTOM" class="BOT" border="0" src="./A.14 The Klein-Gordon equation_files/img21.gif" alt="$m$"></span></nobr> of the par­ti­cle is not zero.  Pho­tons need not
+ap­ply.
+
+<p class="par">
+An­other prob­lem arises be­cause even though the square en­ergy <nobr><span class="MATH"><img width="26" height="18" align="BOTTOM" class="BOT" border="0" src="./A.14 The Klein-Gordon equation_files/img3902.gif" alt="$E^2$"></span></nobr> is
+nor­mally pos­i­tive, the en­ergy <nobr><span class="MATH"><img width="18" height="16" align="BOTTOM" class="BOT" border="0" src="./A.14 The Klein-Gordon equation_files/img19.gif" alt="$E$"></span></nobr> it­self can still be both pos­i­tive or
+neg­a­tive.  That is a prob­lem, be­cause then there is no lower limit to
+the en­ergy, there is no ground state.  The par­ti­cle can then
+tran­si­tion to states of lower and lower en­ergy tend­ing to mi­nus
+in­fin­ity.  That would re­lease un­bounded amounts of en­ergy.  (Since the
+ki­netic en­ergy can be ar­bi­trar­ily large, the pos­i­tive value of the
+en­ergy can be ar­bi­trar­ily large.  That makes the neg­a­tive value of the
+en­ergy also ar­bi­trar­ily large in mag­ni­tude.)
+
+</p><p class="par">
+You might say, just ig­nore the neg­a­tive en­ergy pos­si­bil­ity.  But Dirac
+found that that does not work; you need both pos­i­tive and neg­a­tive
+en­ergy states to ex­plain such things as the hy­dro­gen en­ergy lev­els.
+The way Dirac solved the prob­lem for elec­trons is to as­sume that all
+neg­a­tive states are al­ready filled with elec­trons.  Un­for­tu­nately,
+that does not work for bosons, since any num­ber of bosons can go into
+a state.
+
+</p><p class="par">
+<a name="130294"></a>The mod­ern view is to con­sider the neg­a­tive en­ergy so­lu­tions to
+rep­re­sent an­tipar­ti­cles.  In that view, an­tipar­ti­cles have pos­i­tive
+en­ergy, but move back­wards in time.  For ex­am­ple, Dirac’s neg­a­tive
+en­ergy states are not elec­trons with neg­a­tive en­ergy, but positrons
+with pos­i­tive en­ergy.  Positrons are then elec­trons that move back­ward
+in time.  To il­lus­trate the idea, con­sider two hy­po­thet­i­cal wave
+func­tions of the form
+<br></p><p class="dedb"></p>
+<div align="CENTER" class="mathdisplay">
+
+<img width="237" height="24" border="0" src="./A.14 The Klein-Gordon equation_files/img3903.gif" alt="\begin{displaymath}
+e^{-{\rm i}E t/\hbar} \psi_1 \quad \mbox{and} \quad e^{{\rm i}E t/\hbar} \psi_2
+\end{displaymath}">
+</div>
+<br class="dedb" clear="ALL">
+<p class="dedb"></p>
+where <nobr><span class="MATH"><img width="18" height="16" align="BOTTOM" class="BOT" border="0" src="./A.14 The Klein-Gordon equation_files/img19.gif" alt="$E$"></span></nobr> is the pos­i­tive root for the en­ergy.  The first wave
+func­tion is no prob­lem; it is of the form of a wave func­tion that you
+would get for a non­rel­a­tivis­tic par­ti­cle of en­ergy <nobr><span class="MATH"><img width="18" height="16" align="BOTTOM" class="BOT" border="0" src="./A.14 The Klein-Gordon equation_files/img19.gif" alt="$E$"></span>.</nobr>  The
+sec­ond wave func­tion is the prob­lem.  It is not con­sid­ered to be a
+par­ti­cle of neg­a­tive en­ergy <nobr><span class="MATH"><img width="16" height="6" align="BOTTOM" class="BOT" border="0" src="./A.14 The Klein-Gordon equation_files/img47.gif" alt="$\vphantom{0}\raisebox{1.5pt}{$-$}$"></span><span class="MATH"><img width="18" height="16" align="BOTTOM" class="BOT" border="0" src="./A.14 The Klein-Gordon equation_files/img19.gif" alt="$E$"></span>.</nobr>  In­stead it is con­sid­ered an
+an­tipar­ti­cle of pos­i­tive en­ergy <nobr><span class="MATH"><img width="18" height="16" align="BOTTOM" class="BOT" border="0" src="./A.14 The Klein-Gordon equation_files/img19.gif" alt="$E$"></span></nobr> that moves back­ward in time.  It
+is the re­ver­sal of the rel­e­vant di­rec­tion of time that causes the sign
+change in the ar­gu­ment of the ex­po­nen­tial.
+
+<p class="par">
+You see why so much quan­tum physics is done us­ing non­rel­a­tivis­tic
+equa­tions.
+
+</p><p class="par">
+
+</p><div class="navigation">
+<br clear="ALL"><hr>
+
+<table width="100%" border="0" cellpadding="0" cellspacing="0"><tbody><tr>
+<td><table border="1" cellpadding="0" cellspacing="0">
+<tbody><tr><td>
+<a name="tex2html5786" href="https://web1.eng.famu.fsu.edu/~dommelen/quantum/style_a/nt_ise.html">
+<img width="52" height="24" align="TOP" border="0" alt="previous" src="./A.14 The Klein-Gordon equation_files/prev.gif"></a></td></tr></tbody></table></td>
+<td><table border="1" cellpadding="0" cellspacing="0">
+<tbody><tr><td>
+<a name="tex2html5792" href="https://web1.eng.famu.fsu.edu/~dommelen/quantum/style_a/addtop.html">
+<img width="35" height="24" align="TOP" border="0" alt="up" src="./A.14 The Klein-Gordon equation_files/up.gif"></a></td></tr></tbody></table></td>
+<td><table border="1" cellpadding="0" cellspacing="0">
+<tbody><tr><td>
+<a name="tex2html5794" href="https://web1.eng.famu.fsu.edu/~dommelen/quantum/style_a/contents.html">
+<img width="86" height="24" align="TOP" border="0" alt="contents" src="./A.14 The Klein-Gordon equation_files/contents.gif"></a></td></tr></tbody></table></td>
+<td><table border="1" cellpadding="0" cellspacing="0">
+<tbody><tr><td>
+<a name="tex2html5796" href="https://web1.eng.famu.fsu.edu/~dommelen/quantum/style_a/indexpage.html">
+<img width="56" height="24" align="TOP" border="0" alt="index" src="./A.14 The Klein-Gordon equation_files/index.gif"></a></td></tr></tbody></table></td>
+<td width="100%" align="RIGHT">
+Next: <a name="tex2html5799" href="https://web1.eng.famu.fsu.edu/~dommelen/quantum/style_a/qft.html">A.15 Quan­tum Field The­ory in a Nanoshell</a>
+&nbsp;</td><td><table border="1" cellpadding="0" cellspacing="0">
+<tbody><tr><td>
+<a name="tex2html5798" href="https://web1.eng.famu.fsu.edu/~dommelen/quantum/style_a/qft.html">
+<img width="52" height="24" align="TOP" border="0" alt="next" src="./A.14 The Klein-Gordon equation_files/next.gif"></a></td></tr></tbody></table></td>
+</tr></tbody></table>
+
+<br class="small">
+
+<table width="100%" border="1" cellpadding="0" cellspacing="0"><tbody><tr>
+<td><table width="100%" border="0" cellpadding="2" cellspacing="0"><tbody><tr>
+<td class="runnerb">&nbsp;<a class="runnerb" href="http://www.eng.famu.fsu.edu/">FAMU-FSU Col­lege of En­gi­neer­ing</a></td>
+<td class="runnerb" align="CENTER">&nbsp;</td>
+<td class="runnerb" align="RIGHT"><a class="runnerb" href="http://www.eng.famu.fsu.edu/~dommelen/l2h">Processed with l2h</a>&nbsp;</td>
+</tr></tbody></table></td>
+</tr></tbody></table>
+</div>
+<!--End of Navigation Panel-->
+
+<!--
+ (Already l2h-hyphenated as: English_US.)
+ -->
+<!--
+ (Already l2h-finalized.)
+ -->
+
+
+</body></html>

@@ -1,0 +1,84 @@
+h1{
+    font-size: 50px;
+    color: red;
+    background-color: rgb(27, 1, 1);
+    padding: 20px;
+    width: 550px;
+    border-radius: 0px 0px 30px 30px;
+    border-style: solid;
+    border-color: 50px red;
+}
+#skillup {
+    width: 400px;
+    height: 200px;
+    background-color: blue;
+    border-radius: 50px;
+    text-align: center;
+    font-size: 30px;
+    color: white;
+    padding-top: 50px;
+    box-shadow: 10px 10px 10px red;
+}
+.skillup {
+    width: 400px;
+    height: 200px;
+    background-color:green;
+    border-radius: 50px;
+    text-align: center;
+    font-size: 30px;
+    color: white;
+    padding-top: 50px;
+    box-shadow: 10px 10px 10px red;
+}
+.container{
+    display: flex;
+    gap: 20px;
+}
+h2{
+    font-size: solid 50px;
+    color:white;
+    background-color:black;
+    padding: 20px;
+    width: 550px;
+    border-radius: 0px 0px 30px 30px;
+    border-style: solid;
+    border-color: 50px white;
+}
+.green {
+    width: 400px;
+    height: 200px;
+    background-color:green;
+    text-align: center;
+    font-size: 30px;
+    justify-content: center;
+    color: white;
+    padding-top: 50px;  
+}
+.white {
+    width: 400px;
+    height: 200px;
+    background-color:white;
+    text-align: center;
+    font-size: 30px;
+    color:solid white;
+    padding-top: 50px;
+}
+.handle {
+    width: 40px;
+    height: 500px;
+    background-color:black;
+    padding-top: 50px;
+}
+.greenish {
+    width: 400px;
+    height: 200px;
+    background-color:green;
+    text-align: center;
+    font-size: 30px;
+    color: white;
+    padding-top: 50px;
+}
+.contain{
+    display: flex;
+    gap: 20px;
+}
