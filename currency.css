@@ -1,0 +1,53 @@
+body{
+  background-color:burlywood;
+  margin: 0;
+}
+#love{
+  display: flex;
+  flex-direction: column;
+  min-width: 100vw;
+  min-height: 70vh;
+  justify-content:space-between;
+  gap: 40px;
+  align-items: center;
+  color:white;
+}
+#converter{
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 40px;
+}
+#amount{
+  background-color: black;
+    color:white;
+    font-style: normal;
+    font-size: small;
+    height: 40px;
+    width: 300px;
+    border-color: greenyellow;
+    border-width: 2px;
+    cursor: pointer;
+}
+#fromcurrency{
+  background-color: black;
+    color:white;
+    font-style: normal;
+    font-size: small;
+    height: 40px;
+    width: 300px;
+    border-color:gainsboro;
+    border-width: 2px;
+    cursor: pointer;
+}
+#tocurrency{
+  background-color: black;
+    color:white;
+    font-style: normal;
+    font-size: small;
+    height: 40px;
+    width: 300px;
+    border-color: greenyellow;
+    border-width: 2px;
+    cursor: pointer;
+}

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<device-width>, initial-scale=1.0">
+    <title>Simple Currency Converter</title>
+    <link rel="stylesheet" href="currency.css"/>
+</head>
+<body>
+    <div id="love">
+        <b><h2> Simple currency converter</h2></b>
+    <div id="converter">
+        <label for="amount">Amount:</label>
+        <input
+        type="number"
+        id="amount"
+        placeholder="Enter amount" 
+        />
+        <label for="fromcurrency"><b>from</b></label>
+        <select
+        id="fromcurrency">
+            <option value="USD">USD</option>
+            <option value="EUR">EUR</option>
+            <option value="GBP">GBP</option>
+            <option value="NGN">NGN</option>
+
+        </select>
+        <label for="tocurrency"><b>To</b></label>
+        <select id="tocurrency">
+            <option value="USD">USD</option>
+            <option value="EUR">EUR</option>
+            <option value="GBP">GBP</option>
+            <option value="NGN">NGN</option>
+
+        </select>
+        <button onclick="convertcurrency()">convert</button>
+        
+        <P id="result"></P>
+
+    </div>
+    </div>
+    <script src="currency.js"></script>
+</body>
+</html>
